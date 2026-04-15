@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Veritas University Orientation Portal</title>
+</head>
+<body>
+
+    <h2>Student Orientation Registration Form</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Student Information</legend>
+
+            
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            
+            <label for="matric">Matric Number:</label><br>
+            <input type="text" id="matric" name="matric" required><br><br>
+
+           
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"  required><br><br>
+
+            
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age"  required><br><br>
+
+            
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male" required> Male<br>
+            <input type="radio" name="gender" value="female"> Female<br>
+            <input type="radio" name="gender" value="other"> Other<br><br>
+
+           
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required><br><br>
+
+           
+            <label for="faculty">Faculty:</label><br>
+            <select id="faculty" name="faculty" required>
+                <option value="">--Select Faculty--</option>
+                <option value="science">Science</option>
+                <option value="engineering">Engineering</option>
+                <option value="management">Management Sciences</option>
+                <option value="social">Social Sciences</option>
+                <option value="humanities">Humanities</option>
+            </select><br><br>
+
+           
+            <label>Documents Submitted:</label><br>
+            <input type="checkbox" name="documents" value="admission_letter"> Admission Letter<br>
+            <input type="checkbox" name="documents" value="birth_certificate"> Birth Certificate<br>
+            <input type="checkbox" name="documents" value="waec_result"> WAEC Result<br>
+            <input type="checkbox" name="documents" value="passport"> Passport Photograph<br><br>
+
+           
+            <label for="file">Upload Passport / Admission Document:</label><br>
+            <input type="file" id="file" name="file" required><br><br>
+
+            
+            <label for="comments">Additional Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Enter any comments here..."></textarea><br><br>
+
+        </fieldset>
+
+        
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
